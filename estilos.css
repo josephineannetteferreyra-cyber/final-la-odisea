@@ -1,0 +1,124 @@
+:root {
+  --negro: #141210;
+  --carbon: #181512;
+  --piedra: #221e1a;
+  --pergamino: #2b2520;
+  --bronce: #c59b57;
+  --terracota: #c86d51;
+  --ceniza: #6e675f;
+  --texto: #eadfce;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--negro);
+  color: var(--texto);
+  font-family: "EB Garamond", serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.pantalla {
+  min-height: 100vh;
+  padding: 4rem 1.5rem;
+}
+
+.cabecera,
+.nodo,
+.ambiente {
+  width: min(100%, 68ch);
+  margin: 0 auto 3rem;
+}
+
+.cabecera {
+  text-align: center;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--bronce);
+  font-family: "Cormorant Garamond", serif;
+  line-height: 1.1;
+  letter-spacing: .03em;
+}
+
+h1 {
+  font-size: clamp(3rem, 10vw, 6rem);
+  margin: .2em 0;
+}
+
+.etiqueta {
+  color: var(--terracota);
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: .72rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.subtitulo {
+  font-style: italic;
+  font-size: 1.35rem;
+}
+
+.nodo {
+  background: var(--piedra);
+  border: 1px solid rgba(197, 155, 87, .45);
+  padding: clamp(1.5rem, 5vw, 3rem);
+}
+
+.marco-imagen {
+  margin-bottom: 2rem;
+  border: 1px solid var(--ceniza);
+  background: var(--carbon);
+  text-align: center;
+}
+
+.marco-imagen img {
+  display: block;
+  width: 100%;
+  min-height: 180px;
+  object-fit: cover;
+}
+
+.leyenda {
+  margin: .5rem;
+  color: var(--ceniza);
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: .75rem;
+}
+
+.decisiones {
+  display: grid;
+  gap: .8rem;
+  margin-top: 2rem;
+}
+
+.boton {
+  display: block;
+  padding: .8rem 1rem;
+  border: 1px solid var(--terracota);
+  color: var(--texto);
+  font-family: "IBM Plex Sans", sans-serif;
+  text-decoration: none;
+  text-align: center;
+}
+
+.boton:hover {
+  background: var(--terracota);
+  color: var(--negro);
+}
+
+.boton.principal {
+  border-color: var(--bronce);
+}
+
+.ambiente iframe {
+  width: 100%;
+  min-height: 315px;
+  border: 1px solid var(--ceniza);
+}
